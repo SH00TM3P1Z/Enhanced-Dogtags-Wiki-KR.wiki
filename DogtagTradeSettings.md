@@ -33,11 +33,3 @@
   }
 }
 ```
-
----
-
-## 모드 매니저에서 설정
-
-SMPZ Mod Manager가 설치되어 있다면, 게임 내에서 **관리자 권한**으로 독택 거래 설정을 GUI로 변경할 수 있습니다.
-
-[거래 조건 (TradeConditions) →](TradeConditions)
