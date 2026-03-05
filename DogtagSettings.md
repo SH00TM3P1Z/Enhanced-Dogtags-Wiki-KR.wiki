@@ -52,12 +52,12 @@
 
 | 항목 | 타입 | 기본값 | 설명 |
 |------|------|--------|------|
-| `NeedDeathWishInitialTime` | int | 21600 | 기본 데스 위시 생존 시간 |
-| `NeedDeathWishLevel1Time` | int | 36000 | 레벨 1 생존 시간 |
-| `NeedDeathWishLevel2Time` | int | 54000 | 레벨 2 생존 시간 |
-| `NeedDeathWishLevel3Time` | int | 72000 | 레벨 3 생존 시간 |
-| `NeedDeathWishLevel4Time` | int | 86400 | 레벨 4 생존 시간 |
-| `NeedDeathWishLevel5Time` | int | 129600 | 레벨 5 생존 시간 |
+| `NeedDeathWishInitialTime` | int | 21600 | 기본 데스 위시까지 필요한 생존 시간 |
+| `NeedDeathWishLevel1Time` | int | 36000 | 레벨 1까지 필요한 생존 시간 |
+| `NeedDeathWishLevel2Time` | int | 54000 | 레벨 2까지 필요한 생존 시간 |
+| `NeedDeathWishLevel3Time` | int | 72000 | 레벨 3까지 필요한 생존 시간 |
+| `NeedDeathWishLevel4Time` | int | 86400 | 레벨 4까지 필요한 생존 시간 |
+| `NeedDeathWishLevel5Time` | int | 129600 | 레벨 5까지 필요한 생존 시간 |
 
 ---
 
@@ -65,11 +65,11 @@
 
 | 항목 | 타입 | 기본값 | 설명 |
 |------|------|--------|------|
-| `NeedDeathWishPlayerKills1` | int | 50 | 레벨 1 플레이어 킬 수 |
-| `NeedDeathWishPlayerKills2` | int | 100 | 레벨 2 플레이어 킬 수 |
-| `NeedDeathWishPlayerKills3` | int | 200 | 레벨 3 플레이어 킬 수 |
-| `NeedDeathWishPlayerKills4` | int | 300 | 레벨 4 플레이어 킬 수 |
-| `NeedDeathWishPlayerKills5` | int | 500 | 레벨 5 플레이어 킬 수 |
+| `NeedDeathWishPlayerKills1` | int | 50 | 레벨 1까지 필요한 플레이어 킬 수 |
+| `NeedDeathWishPlayerKills2` | int | 100 | 레벨 2까지 필요한 플레이어 킬 수 |
+| `NeedDeathWishPlayerKills3` | int | 200 | 레벨 3까지 필요한 플레이어 킬 수 |
+| `NeedDeathWishPlayerKills4` | int | 300 | 레벨 4까지 필요한 플레이어 킬 수 |
+| `NeedDeathWishPlayerKills5` | int | 500 | 레벨 5까지 필요한 플레이어 킬 수 |
 
 ---
 
@@ -77,11 +77,11 @@
 
 | 항목 | 타입 | 기본값 | 설명 |
 |------|------|--------|------|
-| `NeedDeathWishAIKills1` | int | 50 | 레벨 1 AI 킬 수 |
-| `NeedDeathWishAIKills2` | int | 100 | 레벨 2 AI 킬 수 |
-| `NeedDeathWishAIKills3` | int | 200 | 레벨 3 AI 킬 수 |
-| `NeedDeathWishAIKills4` | int | 300 | 레벨 4 AI 킬 수 |
-| `NeedDeathWishAIKills5` | int | 500 | 레벨 5 AI 킬 수 |
+| `NeedDeathWishAIKills1` | int | 50 | 레벨 1까지 필요한 AI 킬 수 |
+| `NeedDeathWishAIKills2` | int | 100 | 레벨 2까지 필요한 AI 킬 수 |
+| `NeedDeathWishAIKills3` | int | 200 | 레벨 3까지 필요한 AI 킬 수 |
+| `NeedDeathWishAIKills4` | int | 300 | 레벨 4까지 필요한 AI 킬 수 |
+| `NeedDeathWishAIKills5` | int | 500 | 레벨 5까지 필요한 AI 킬 수 |
 
 ---
 
