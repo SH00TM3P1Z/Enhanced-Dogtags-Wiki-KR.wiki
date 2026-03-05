@@ -28,7 +28,6 @@
 | `DistanceUnit` | int | 0 | 거리 단위 (0=미터, 1=야드) |
 | `ShowDistance` | bool | true | 거리 표시 |
 | `KeepKillCountsOnDeath` | bool | true | 사망 시 킬 카운트 유지 |
-| `UseCustomAINameDisplay` | bool | false | AI 커스텀 이름 표시 사용 |
 
 ---
 
