@@ -32,7 +32,7 @@ AI(익스팬션 AI)가 독택을 소지할 수 있는지, AI 독택을 루팅할
 
 | 파일 | 용도 |
 |------|------|
-| **DogtagSettings.json** | 플레이어 독택 기본 동작 (루팅, 데스 위ㅅ; 등) |
+| **DogtagSettings.json** | 플레이어 독택 기본 동작 (루팅, 데스 위시 등) |
 | **AIDogtagSettings.json** | AI 독택 동작 (AI 소지/루팅 허용) |
 
 AI 독택은 거래 시스템에서 사용 가능합니다. [거래 조건 (TradeConditions)](TradeConditions)의 `AIDogtag` 설정과 함께 사용됩니다.
