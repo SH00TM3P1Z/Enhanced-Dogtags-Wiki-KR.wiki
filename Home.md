@@ -1,6 +1,6 @@
 # Enhanced Dogtags - 독택 설정 위키
 
-DayZ Enhanced Dogtags 모드의 모든 독택 관련 설정을 설명하는 문서입니다.
+SH00TM3P1Z(SMPZ)의 Enhanced Dogtags 모드의 모든 독택 관련 설정을 설명하는 문서입니다.
 
 ## 목차
 
