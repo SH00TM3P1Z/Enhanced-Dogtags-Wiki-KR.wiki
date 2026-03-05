@@ -5,10 +5,12 @@ DayZ Enhanced Dogtags 모드의 모든 독택 관련 설정을 설명하는 문�
 ## 목차
 
 1. [설정 파일 경로](#설정-파일-경로)
-2. [독택 거래 설정 (DogtagTradeSettings)](#독택-거래-설정)
-3. [거래 조건 (TradeConditions)](#거래-조건)
-4. [아이템별 거래 조건 (ItemTradeConditions)](#아이템별-거래-조건)
-5. [거래 아이템 목록](#거래-아이템-목록)
+2. [독택 기본 설정 (DogtagSettings)](#독택-기본-설정)
+3. [AI 독택 설정 (AIDogtagSettings)](#ai-독택-설정)
+4. [독택 거래 설정 (DogtagTradeSettings)](#독택-거래-설정)
+5. [거래 조건 (TradeConditions)](#거래-조건)
+6. [아이템별 거래 조건 (ItemTradeConditions)](#아이템별-거래-조건)
+7. [거래 아이템 목록](#거래-아이템-목록)
 
 ---
 
@@ -19,10 +21,24 @@ DayZ Enhanced Dogtags 모드의 모든 독택 관련 설정을 설명하는 문�
 | 경로 | 설명 |
 |------|------|
 | `$profile:EnhancedDogtag\Config\` | 설정 폴더 |
+| `$profile:EnhancedDogtag\Config\DogtagSettings.json` | 독택 기본 설정 (루팅, Death Wish 등) |
+| `$profile:EnhancedDogtag\Config\AIDogtagSettings.json` | AI 독택 설정 |
 | `$profile:EnhancedDogtag\Config\DogtagTradeSettings.json` | 독택 거래 메인 설정 |
 | `$profile:EnhancedDogtag\Config\Category\` | 카테고리별 거래 아이템 JSON |
 
 > **참고:** `$profile:`은 DayZ 서버 프로필 경로입니다. (예: `DayZServer\Profiles\`)
+
+---
+
+## 독택 기본 설정
+
+[기본 설정 상세 문서 →](DogtagSettings)
+
+---
+
+## AI 독택 설정
+
+[AI 독택 설정 상세 문서 →](AIDogtagSettings)
 
 ---
 
