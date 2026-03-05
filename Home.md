@@ -23,7 +23,7 @@ SH00TM3P1Z(SMPZ)가 제작한 Enhanced Dogtags 모드의 모든 독택 관련 �
 | 경로 | 설명 |
 |------|------|
 | `$profile:EnhancedDogtag\Config\` | 설정 폴더 |
-| `$profile:EnhancedDogtag\Config\DogtagSettings.json` | 독택 기본 설정 (루팅, Death Wish 등) |
+| `$profile:EnhancedDogtag\Config\DogtagSettings.json` | 독택 기본 설정 (루팅, 데스 위시 등) |
 | `$profile:EnhancedDogtag\Config\AIDogtagSettings.json` | AI 독택 설정 |
 | `$profile:EnhancedDogtag\Config\DogtagTradeSettings.json` | 독택 거래 메인 설정 |
 | `$profile:EnhancedDogtag\Config\Category\` | 카테고리별 거래 아이템 JSON |
