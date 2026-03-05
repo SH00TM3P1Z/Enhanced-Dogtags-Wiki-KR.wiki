@@ -34,6 +34,12 @@ SH00TM3P1Z(SMPZ)가 제작한 Enhanced Dogtags 모드의 모든 독택 관련 �
 
 ---
 
+## 모드 매니저에서 설정
+
+`SMPZ Mod Manager`가 설치되어 있다면, **어드민 권한**으로 모든 독택 설정을 게임 내 모드 매니저 메뉴에서 변경할 수 있습니다.
+
+---
+
 ## 독택 기본 설정
 
 [기본 설정 상세 문서 →](DogtagSettings)
@@ -73,9 +79,3 @@ SH00TM3P1Z(SMPZ)가 제작한 Enhanced Dogtags 모드의 모든 독택 관련 �
 ## 독택 라이프타임 데이터 (DogtagLifetime)
 
 [독택 라이프타임 데이터 상세 문서 →](DogtagLifetimeData)
-
----
-
-## 모드 매니저에서 설정
-
-`SMPZ Mod Manager`가 설치되어 있다면, **어드민 권한**으로 모든 독택 설정을 게임 내 모드 매니저 메뉴에서 변경할 수 있습니다.
