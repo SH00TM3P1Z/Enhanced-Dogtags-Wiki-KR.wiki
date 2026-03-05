@@ -29,6 +29,20 @@
 | `ShowDistance` | bool | true | 거리 표시 |
 | `KeepKillCountsOnDeath` | bool | true | 사망 시 킬 카운트 유지 |
 
+### GeneralDogtagSettings 세부 동작
+
+**AllowDogtagLooting:** false로 두면 아무도 시체에서 독택을 주울 수 없습니다. true면 다른 조건을 만족할 때 루팅 가능합니다.
+
+**DisableSuicideDogtagLooting:** true면 자살로 죽은 플레이어의 독택은 절대 루팅할 수 없습니다. false면 자살 독택도 루팅 가능합니다(다른 조건에 따라).
+
+**EnableDogtagRespawnDelay / DogtagRespawnDelaySeconds:** 자살로 죽은 경우에만 적용됩니다. true로 두면 사망 후 지정한 초(기본 300초, 5분)가 지나야 그 독택을 루팅할 수 있습니다. false면 자살 독택도 즉시 루팅 가능합니다.
+
+**ShowPlayerKills, ShowAIKills:** 독택 아이템에 표시되는 플레이어 킬 수, AI 킬 수를 켜거나 끕니다.
+
+**DistanceUnit:** 0이면 미터(m), 1이면 야드로 거리를 표시합니다.
+
+**KeepKillCountsOnDeath:** true면 사망 시 이전 생존 동안의 킬 수가 DogtagLifetime.json에 저장되고, 새 독택에 반영됩니다. false면 사망 시 킬 수가 초기화됩니다.
+
 ---
 
 ## DeathWishSettings (데스 위시 설정)
@@ -44,11 +58,24 @@
 | `ShowSpecialPhrase` | int | 1 | 데스 위시 특수 문구 표시 모드 |
 | `DeathWishRespawnEnabled` | bool | true | 데스 위시 리스폰 시스템 활성화(플레이어의 마지막 사망 위치에서 리스폰)|
 
+### DeathWishSettings 세부 동작
+
+**DeathWishConditionType:** 데스 위시 레벨 업에 필요한 킬 조건입니다.
+- 0: 플레이어 킬 수와 AI 킬 수 둘 다 목표치를 채워야 레벨 업
+- 1: 플레이어 킬 수만 목표치를 채우면 레벨 업 (AI 킬은 무시)
+- 2: AI 킬 수만 목표치를 채우면 레벨 업 (플레이어 킬은 무시)
+
+**KeepDeathWishOnDeath:** true면 사망 후 리스폰해도 이전 데스 위시 레벨이 유지됩니다. DogtagLifetime.json에 저장됩니다.
+
+**DeathWishRespawnEnabled:** true면 데스 위시 레벨에 따라 마지막 사망 위치에서 리스폰될 확률이 적용됩니다. DeathWishRespawnSettings의 확률을 사용합니다.
+
 ---
 
 ## NeedDeathWishTimeSettings (데스 위시 시간 조건)
 
-모든 시간 값은 **초 단위**입니다. (예: 21600 = 6시간)
+모든 시간 값은 **초 단위**입니다. (예: 21600은 6시간)
+
+**동작:** 각 레벨로 올라가려면 해당 시간만큼 생존해야 합니다. NeedDeathWishInitialTime은 일반 독택에서 데스 위시로 바뀌는 데 필요한 시간이고, 이후 레벨별 시간은 그 다음 레벨로 올라가는 데 필요한 생존 시간입니다. 시간 조건과 함께 킬 수 조건(DeathWishConditionType에 따라)도 충족해야 합니다.
 
 | 항목 | 타입 | 기본값 | 설명 |
 |------|------|--------|------|
@@ -88,6 +115,8 @@
 ## DeathWishRespawnSettings (데스 위시 리스폰 확률)
 
 데스 위시 리스폰 시스템으로, 각 데스 위시 레벨별 마지막 사망 위치로 리스폰될 확률(%)입니다.
+
+**동작:** 사망 시 0에서 99 사이의 난수가 생성되고, 해당 레벨의 확률보다 작으면 마지막 사망 위치에서 리스폰됩니다. 예를 들어 DeathWishRespawnChance3이 50이면 50% 확률로 리스폰됩니다. 100이면 항상 리스폰됩니다.
 
 | 항목 | 타입 | 기본값 | 설명 |
 |------|------|--------|------|
