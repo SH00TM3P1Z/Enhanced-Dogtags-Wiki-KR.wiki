@@ -39,9 +39,9 @@
 | `ShowLifetimeToDeathWish` | bool | true | 데스 위시까지 생존 시간 표시 |
 | `ShowPlayerKillsToDeathWish` | bool | true | 데스 위시까지 플레이어 킬 수 표시 |
 | `ShowAIKillsToDeathWish` | bool | true | 데스 위시까지 AI 킬 수 표시 |
-| `DeathWishConditionType` | int | 0 | 데스 위시 조건 타입 (0 = 플레이어 & AI, 1 = 플레이어, 2 = AI) |
+| `DeathWishConditionType` | int | 0 | 데스 위시 킬 조건 타입 (0 = 플레이어와 AI, 1 = 플레이어, 2 = AI) |
 | `KeepDeathWishOnDeath` | bool | true | 사망 시 데스 위시 레벨 유지 |
-| `ShowSpecialPhrase` | int | 1 | 특수 문구 표시 모드 |
+| `ShowSpecialPhrase` | int | 1 | 데스 위시 특수 문구 표시 모드 |
 | `DeathWishRespawnEnabled` | bool | true | 데스 위시 리스폰 기능 활성화 |
 
 ---
