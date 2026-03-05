@@ -73,3 +73,9 @@ SH00TM3P1Z(SMPZ)가 제작한 Enhanced Dogtags 모드의 모든 독택 관련 �
 ## 독택 라이프타임 데이터 (DogtagLifetime)
 
 [독택 라이프타임 데이터 상세 문서 →](DogtagLifetimeData)
+
+---
+
+## 모드 매니저에서 설정
+
+SMPZ Mod Manager가 설치되어 있다면, 게임 내에서 **관리자 권한**으로 독택 거래 설정을 GUI로 변경할 수 있습니다.
