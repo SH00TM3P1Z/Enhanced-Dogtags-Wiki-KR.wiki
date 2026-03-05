@@ -20,13 +20,13 @@
 {
     "PlayerEntries": [
         {
-            "PlayerName": "Ya-Mahaba",
+            "PlayerName": "SH00TM3P1Z",
             "PlayerId": "d2xG6LXwQPwK10j4pPC2LnItlC7RxZcmRCLyyqJaRNk=",
             "LifetimeSeconds": 3670,
-            "TagType": "SMPZ_Dogtag_DeathWish_5",
+            "TagType": "SMPZ_Dogtag",
             "BloodType": "None",
             "PlayerKillCount": 29,
-            "AIKillCount": 819,
+            "AIKillCount": 45,
             "LastUpdateTime": "2026-3-5 14:39:50"
         }
     ]
