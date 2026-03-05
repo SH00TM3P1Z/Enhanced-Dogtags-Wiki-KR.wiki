@@ -16,7 +16,7 @@ AI가 독택을 소지할 수 있는지, AI 독택을 루팅할 수 있는지를
 
 ### 세부 동작
 
-**AIDogtagEnabled:** false면 AI(좀비, 확장 AI 등)가 독택을 소지하지 않습니다. AI 시체에서 독택이 나오지 않습니다.
+**AIDogtagEnabled:** false면 AI가 독택을 소지하지 않습니다. AI 시체에서 독택이 나오지 않습니다.
 
 **AIDogtagLootingEnabled:** false면 AI 시체에 독택이 있어도 플레이어가 루팅할 수 없습니다. AIDogtagEnabled가 true여도 루팅이 막힙니다.
 
