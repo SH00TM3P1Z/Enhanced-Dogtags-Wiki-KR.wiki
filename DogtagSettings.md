@@ -61,7 +61,7 @@
 
 ---
 
-## NeedDeathWishPlayerKillsSettings (데스 위시 레벨 업 플레이어 킬 조건)
+## NeedDeathWishPlayerKillsSettings (데스 위시 레벨 업 플레이어 킬 수 조건)
 
 | 항목 | 타입 | 기본값 | 설명 |
 |------|------|--------|------|
@@ -73,7 +73,7 @@
 
 ---
 
-## NeedDeathWishAIKillsSettings (데스 위시 레벨 업 AI 킬 조건)
+## NeedDeathWishAIKillsSettings (데스 위시 레벨 업 AI 킬 수 조건)
 
 | 항목 | 타입 | 기본값 | 설명 |
 |------|------|--------|------|
