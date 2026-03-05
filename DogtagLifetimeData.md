@@ -18,18 +18,18 @@
 
 ```json
 {
-  "PlayerEntries": [
-    {
-      "PlayerName": "PlayerName",
-      "PlayerId": "76561198xxxxxxxx",
-      "LifetimeSeconds": 3600,
-      "TagType": "SMPZ_Dogtag_DeathWish_2",
-      "BloodType": "O+",
-      "PlayerKillCount": 5,
-      "AIKillCount": 12,
-      "LastUpdateTime": "2025-3-5 14:30:00"
-    }
-  ]
+    "PlayerEntries": [
+        {
+            "PlayerName": "Ya-Mahaba",
+            "PlayerId": "d2xG6LXwQPwK10j4pPC2LnItlC7RxZcmRCLyyqJaRNk=",
+            "LifetimeSeconds": 3670,
+            "TagType": "SMPZ_Dogtag_DeathWish_5",
+            "BloodType": "None",
+            "PlayerKillCount": 29,
+            "AIKillCount": 819,
+            "LastUpdateTime": "2026-3-5 14:39:50"
+        }
+    ]
 }
 ```
 
@@ -40,7 +40,7 @@
 | 항목 | 타입 | 설명 |
 |------|------|------|
 | `PlayerName` | string | 플레이어 이름 |
-| `PlayerId` | string | 스팀 ID (고유 식별자) |
+| `PlayerId` | string | 플레이어 고유 식별자 (Base64 인코딩) |
 | `LifetimeSeconds` | int | 마지막 생존 시간(초) |
 | `TagType` | string | 독택 타입 (예: `SMPZ_Dogtag_DeathWish_1` ~ `5`, 기본 독택 등) |
 | `BloodType` | string | 혈액형 (O+, O-, A+, A-, B+, B-, AB+, AB-, None) |
