@@ -49,9 +49,9 @@
 
 - **형식:** `YYYY/MM/DD` (예: `2025/03/01`)
 - **UseDateRange가 true일 때:**
-  - `StartDate`만 있으면: 현재 날짜 ≥ StartDate일 때만 거래 가능
-  - `EndDate`만 있으면: 현재 날짜 ≤ EndDate일 때만 거래 가능
-  - 둘 다 있으면: StartDate ≤ 현재 날짜 ≤ EndDate일 때만 거래 가능
+  - `StartDate`만 있으면: 현재 날짜가 시작일과 같거나 그 이후일 때만 거래 가능
+  - `EndDate`만 있으면: 현재 날짜가 종료일과 같거나 그 이전일 때만 거래 가능
+  - 둘 다 있으면: 현재 날짜가 시작일과 종료일 사이(둘 다 포함)일 때만 거래 가능
   - 둘 다 비어 있으면: 날짜 제한 없음 (UseDateRange가 true여도)
 
 ### TimeZone
@@ -81,16 +81,16 @@
 
 - **true:** **토요일·일요일**에만 거래 가능 (해당 TimeZone 기준).
 - **주의:** `UseWeekendOnly`를 사용하려면 **반드시** 다음이 모두 충족되어야 합니다.
-  - `UseDateRange` = true
-  - `StartDate` ≠ ""
-  - `EndDate` ≠ ""
-- 위 조건이 하나라도 맞지 않으면 거래가 항상 차단됩니다.
+  - `UseDateRange`를 true로 설정
+  - `StartDate`에 날짜 값 입력
+  - `EndDate`에 날짜 값 입력
+- 위 조건 중 하나라도 빠지면 거래가 항상 차단됩니다.
 
 ### 동작 순서 요약
 
-1. `UseDateRange` = false → 날짜/주말 제한 없음
-2. `UseDateRange` = true → `StartDate`/`EndDate` 범위 확인
-3. `UseWeekendOnly` = true → 위 범위 내에서 **토·일요일만** 거래 가능
+1. `UseDateRange`가 false면 날짜/주말 제한 없음
+2. `UseDateRange`가 true면 `StartDate`와 `EndDate` 범위 확인
+3. `UseWeekendOnly`가 true면 위 범위 안에서 **토·일요일만** 거래 가능
 
 ### 날짜 설정 예시
 
