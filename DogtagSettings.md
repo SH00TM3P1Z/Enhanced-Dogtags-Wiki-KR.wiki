@@ -29,8 +29,6 @@
 | `ShowDistance` | bool | true | 거리 표시 |
 | `KeepKillCountsOnDeath` | bool | true | 사망 시 킬 카운트 유지 |
 | `UseCustomAINameDisplay` | bool | false | AI 커스텀 이름 표시 사용 |
-| `CustomAINameList` | array | [] | AI 커스텀 이름 목록 |
-| `CustomAIBossNameList` | array | [] | AI 보스 커스텀 이름 목록 |
 
 ---
 
