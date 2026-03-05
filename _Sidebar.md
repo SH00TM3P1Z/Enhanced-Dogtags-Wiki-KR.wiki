@@ -6,3 +6,4 @@
 - [거래 조건 (TradeConditions)](TradeConditions)
 - [아이템별 거래 조건](ItemTradeConditions)
 - [거래 아이템 목록](TradeItemList)
+- [독택 라이프타임 데이터](DogtagLifetimeData)
