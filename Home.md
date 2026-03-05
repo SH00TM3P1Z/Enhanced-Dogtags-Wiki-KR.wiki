@@ -37,6 +37,7 @@ SH00TM3P1Z(SMPZ)가 제작한 Enhanced Dogtags 모드의 모든 독택 관련 �
 ## 모드 매니저에서 설정
 
 `SMPZ Mod Manager`가 설치되어 있다면, **어드민 권한**으로 모든 독택 설정을 게임 내 모드 매니저 메뉴에서 변경할 수 있습니다.
+<img width="1339" height="806" alt="스크린샷 2026-03-05 151403" src="https://github.com/user-attachments/assets/b7cf9f89-93ce-461d-8715-56c54838e2d9" />
 
 ---
 
