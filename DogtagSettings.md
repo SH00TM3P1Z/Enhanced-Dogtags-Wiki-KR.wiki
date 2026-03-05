@@ -39,7 +39,7 @@
 
 **ShowPlayerKills, ShowAIKills:** 독택 아이템에 표시되는 플레이어 킬 수, AI 킬 수를 켜거나 끕니다.
 
-**DistanceUnit:** 0이면 미터(m), 1이면 야드(yd)로 거리를 표시합니다.
+**DistanceUnit:** 0이면 미터(m), 1이면 야드(yd)로 플레이어의 사망 독택 정보에 거리를 표시합니다.
 
 **KeepKillCountsOnDeath:** true면 사망 시 이전 생존 동안의 킬 수가 DogtagLifetime.json에 저장되고, 새 독택에 반영됩니다. false면 사망 시 킬 수가 초기화됩니다.
 
