@@ -42,7 +42,7 @@
 | `DeathWishConditionType` | int | 0 | 데스 위시 킬 조건 타입 (0 = 플레이어와 AI, 1 = 플레이어, 2 = AI) |
 | `KeepDeathWishOnDeath` | bool | true | 사망 시 데스 위시 레벨 유지 |
 | `ShowSpecialPhrase` | int | 1 | 데스 위시 특수 문구 표시 모드 |
-| `DeathWishRespawnEnabled` | bool | true | 데스 위시 리스폰 기능 활성화 |
+| `DeathWishRespawnEnabled` | bool | true | 데스 위시 리스폰 시스템 활성화(플레이어의 마지막 사망 위치에서 리스폰)|
 
 ---
 
