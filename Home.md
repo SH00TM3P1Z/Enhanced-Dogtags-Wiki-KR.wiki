@@ -22,7 +22,7 @@ DayZ Enhanced Dogtags 모드의 모든 독택 관련 설정을 설명하는 문�
 | `$profile:EnhancedDogtag\Config\DogtagTradeSettings.json` | 독택 거래 메인 설정 |
 | `$profile:EnhancedDogtag\Config\Category\` | 카테고리별 거래 아이템 JSON |
 
-> **참고:** `$profile:`은 DayZ 서버 프로필 경로입니다. (예: `C:\Users\...\Documents\DayZ\Profiles\`)
+> **참고:** `$profile:`은 DayZ 서버 프로필 경로입니다. (예: `DayZServer\Profiles\`)
 
 ---
 
