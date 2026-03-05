@@ -2,7 +2,7 @@
 
 **파일 경로:** `$profile:EnhancedDogtag\Config\AIDogtagSettings.json`
 
-AI(좀비, 확장 AI 등)가 독택을 소지할 수 있는지, AI 독택을 루팅할 수 있는지를 제어하는 설정 파일입니다.
+AI(익스팬션 AI)가 독택을 소지할 수 있는지, AI 독택을 루팅할 수 있는지를 제어하는 설정 파일입니다.
 
 ---
 
