@@ -2,7 +2,7 @@
 
 **파일 경로:** `$profile:EnhancedDogtag\Config\DogtagSettings.json`
 
-독택 시스템의 기본 동작(루팅, Death Wish, 표시 옵션 등)을 정의하는 설정 파일입니다. **독택 거래**와는 별도로, 독택 아이템 자체의 동작을 제어합니다.
+독택 시스템의 기본 동작(루팅, 데스 위시, 표시 옵션 등)을 정의하는 설정 파일입니다. **독택 거래**와는 별도로, 독택 아이템 자체의 동작을 제어합니다.
 
 ---
 
@@ -31,28 +31,28 @@
 
 ---
 
-## DeathWishSettings (Death Wish 설정)
+## DeathWishSettings (데스 위시 설정)
 
 | 항목 | 타입 | 기본값 | 설명 |
 |------|------|--------|------|
-| `DeathWishEnabled` | bool | true | Death Wish 기능 활성화 |
-| `ShowLifetimeToDeathWish` | bool | true | Death Wish까지 생존 시간 표시 |
-| `ShowPlayerKillsToDeathWish` | bool | true | Death Wish까지 플레이어 킬 수 표시 |
-| `ShowAIKillsToDeathWish` | bool | true | Death Wish까지 AI 킬 수 표시 |
-| `DeathWishConditionType` | int | 0 | Death Wish 조건 타입 (0=AND, 1=OR 등) |
-| `KeepDeathWishOnDeath` | bool | true | 사망 시 Death Wish 레벨 유지 |
+| `DeathWishEnabled` | bool | true | 데스 위시 기능 활성화 |
+| `ShowLifetimeToDeathWish` | bool | true | 데스 위시까지 생존 시간 표시 |
+| `ShowPlayerKillsToDeathWish` | bool | true | 데스 위시까지 플레이어 킬 수 표시 |
+| `ShowAIKillsToDeathWish` | bool | true | 데스 위시까지 AI 킬 수 표시 |
+| `DeathWishConditionType` | int | 0 | 데스 위시 조건 타입 (0=AND, 1=OR 등) |
+| `KeepDeathWishOnDeath` | bool | true | 사망 시 데스 위시 레벨 유지 |
 | `ShowSpecialPhrase` | int | 1 | 특수 문구 표시 모드 |
-| `DeathWishRespawnEnabled` | bool | true | Death Wish 리스폰 기능 활성화 |
+| `DeathWishRespawnEnabled` | bool | true | 데스 위시 리스폰 기능 활성화 |
 
 ---
 
-## NeedDeathWishTimeSettings (Death Wish 시간 조건)
+## NeedDeathWishTimeSettings (데스 위시 시간 조건)
 
 모든 시간 값은 **초 단위**입니다. (예: 21600 = 6시간)
 
 | 항목 | 타입 | 기본값 | 설명 |
 |------|------|--------|------|
-| `NeedDeathWishInitialTime` | int | 21600 | 초기 Death Wish 생존 시간 |
+| `NeedDeathWishInitialTime` | int | 21600 | 기본 데스 위시 생존 시간 |
 | `NeedDeathWishLevel1Time` | int | 36000 | 레벨 1 생존 시간 |
 | `NeedDeathWishLevel2Time` | int | 54000 | 레벨 2 생존 시간 |
 | `NeedDeathWishLevel3Time` | int | 72000 | 레벨 3 생존 시간 |
@@ -61,7 +61,7 @@
 
 ---
 
-## NeedDeathWishPlayerKillsSettings (Death Wish 플레이어 킬 조건)
+## NeedDeathWishPlayerKillsSettings (데스 위시 레벨 업 플레이어 킬 조건)
 
 | 항목 | 타입 | 기본값 | 설명 |
 |------|------|--------|------|
@@ -73,7 +73,7 @@
 
 ---
 
-## NeedDeathWishAIKillsSettings (Death Wish AI 킬 조건)
+## NeedDeathWishAIKillsSettings (데스 위시 레벨 업 AI 킬 조건)
 
 | 항목 | 타입 | 기본값 | 설명 |
 |------|------|--------|------|
@@ -85,9 +85,9 @@
 
 ---
 
-## DeathWishRespawnSettings (Death Wish 리스폰 확률)
+## DeathWishRespawnSettings (데스 위시 리스폰 확률)
 
-각 Death Wish 레벨별 리스폰 시 적용될 확률(%)입니다.
+각 데스 위시 레벨별 리스폰 시 적용될 확률(%)입니다.
 
 | 항목 | 타입 | 기본값 | 설명 |
 |------|------|--------|------|
@@ -164,7 +164,7 @@
 
 | 파일 | 용도 |
 |------|------|
-| **DogtagSettings.json** | 독택 기본 동작 (루팅, Death Wish, 표시 등) |
+| **DogtagSettings.json** | 독택 기본 동작 (루팅, 데스 위시, 표시 등) |
 | **DogtagTradeSettings.json** | 독택 거래 시스템 (아이템 교환, 조건 등) |
 
 독택 거래를 사용하려면 `DogtagSettings.json`의 `DogtagEnabled`가 `true`여야 합니다.
