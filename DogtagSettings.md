@@ -114,10 +114,7 @@
     "ShowAIKills": true,
     "DistanceUnit": 0,
     "ShowDistance": true,
-    "KeepKillCountsOnDeath": true,
-    "UseCustomAINameDisplay": false,
-    "CustomAINameList": [],
-    "CustomAIBossNameList": []
+    "KeepKillCountsOnDeath": true
   },
   "DeathWishSettings": {
     "DeathWishEnabled": true,
