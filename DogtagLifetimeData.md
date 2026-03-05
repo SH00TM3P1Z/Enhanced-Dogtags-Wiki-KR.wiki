@@ -40,7 +40,7 @@
 | 항목 | 타입 | 설명 |
 |------|------|------|
 | `PlayerName` | string | 플레이어 이름 |
-| `PlayerId` | string | 플레이어 고유 식별자 (Base64 인코딩) |
+| `PlayerId` | string | 플레이어 고유 식별자 (스팀64 ID) |
 | `LifetimeSeconds` | int | 마지막 생존 시간(초) |
 | `TagType` | string | 독택 타입 (예: `SMPZ_Dogtag_DeathWish_1` ~ `5`, 기본 독택 등) |
 | `BloodType` | string | 혈액형 (O+, O-, A+, A-, B+, B-, AB+, AB-, None) |
