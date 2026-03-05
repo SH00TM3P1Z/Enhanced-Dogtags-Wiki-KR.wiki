@@ -167,6 +167,6 @@
 | **DogtagSettings.json** | 독택 기본 동작 (루팅, 데스 위시, 표시 등) |
 | **DogtagTradeSettings.json** | 독택 거래 시스템 (아이템 교환, 조건 등) |
 
-독택 거래 상점 시스템을 사용하려면 `DogtagSettings.json`의 `DogtagEnabled`가 `true`여야 합니다.
+`독택 거래 상점 시스템`을 사용하려면 `DogtagSettings.json`의 `DogtagEnabled`가 `true`여야 합니다.
 
 [독택 거래 설정 →](DogtagTradeSettings)
