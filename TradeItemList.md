@@ -65,6 +65,40 @@ Config/
 
 ---
 
+## 재귀 부착물 예시
+
+부착물 안에 또 다른 부착물을 중첩할 수 있습니다. (Assault Rifle.json의 SCAR-L 참고)
+
+```json
+"Attachments": [
+  {
+    "ItemClassName": "SMPZ_Mag_SCAR_L_30Rnd",
+    "Attachments": []
+  },
+  {
+    "ItemClassName": "SMPZ_Attachments_SCAR_Rearsight",
+    "Attachments": []
+  },
+  {
+    "ItemClassName": "SMPZ_Attachments_SCAR_Polymer_Buttstock_FDE",
+    "Attachments": [
+      {
+        "ItemClassName": "SMPZ_Attachments_SCAR_Retractable_Buttstock_FDE",
+        "Attachments": []
+      },
+      {
+        "ItemClassName": "SMPZ_Attachments_SCAR_Cheek_FDE",
+        "Attachments": []
+      }
+    ]
+  }
+]
+```
+
+위 예시에서 `SCAR_Polymer_Buttstock_FDE`는 그 자체에 `Retractable_Buttstock`과 `Cheek` 두 개의 부착물을 갖습니다. 이처럼 부착물 → 부착물 → … 형태로 계층을 이어갈 수 있습니다.
+
+---
+
 ## 참고
 
 - **카테고리/서브카테고리** 이름은 폴더명과 JSON 파일명(확장자 제외)으로 결정됩니다.
