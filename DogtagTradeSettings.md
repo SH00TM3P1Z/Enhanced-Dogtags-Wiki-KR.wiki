@@ -14,26 +14,6 @@
 | `TimeZone` | string | "UTC" | 시간대 (예: KST, UTC) |
 | `IncludeAttachmentsPrice` | bool | false | 부착물 가격을 독택 수에 포함 여부 |
 
-## 설정 예시
-
-```json
-{
-  "Version": 8,
-  "Enabled": true,
-  "UseDateRange": false,
-  "UseWeekendOnly": false,
-  "StartDate": "",
-  "EndDate": "",
-  "TimeZone": "UTC",
-  "IncludeAttachmentsPrice": false,
-  "TradeConditions": {
-    "Enabled": 1,
-    "PlayerDogtag": { ... },
-    "AIDogtag": { ... }
-  }
-}
-```
-
 ---
 
 ## 날짜/시간 제한 설정 (세부 동작)
@@ -100,6 +80,16 @@
 | 3월 한 달만 | true | "2025/03/01" | "2025/03/31" | false | "KST" |
 | 3월 주말만 | true | "2025/03/01" | "2025/03/31" | true | "KST" |
 | 특정일부터 무제한 | true | "2025/03/15" | "" | false | "UTC" |
+
+---
+
+## IncludeAttachmentsPrice (부착물 가격 세부 동작)
+
+**false:** 아이템의 `NeedDogtagAmount`만 사용합니다. 부착물은 개수에 포함되지 않습니다.
+
+**true:** 아이템 기본 가격에 부착물 가격을 더합니다. 부착물도 각각 거래 아이템 목록에 등록된 경우 그 `NeedDogtagAmount`가 합산됩니다. 재귀 부착물(부착물 안의 부착물)도 모두 합산됩니다.
+
+예: M4A1 기본 10개, 스코프 2개, 탄창 1개 부착 시, true면 총 13개 독택이 필요합니다.
 
 ---
 
