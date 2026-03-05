@@ -26,7 +26,7 @@
 | `ShowPlayerKills` | bool | true | 플레이어 킬 수 표시 |
 | `ShowAIKills` | bool | true | AI 킬 수 표시 |
 | `DistanceUnit` | int | 0 | 거리 단위 (0=미터, 1=야드) |
-| `ShowDistance` | bool | true | 거리 표시 |
+| `ShowDistance` | bool | true | 사망 독택 정보에 거리 정보 표시 |
 | `KeepKillCountsOnDeath` | bool | true | 사망 시 킬 카운트 유지 |
 
 ---
