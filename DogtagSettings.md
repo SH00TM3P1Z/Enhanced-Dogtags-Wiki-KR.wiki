@@ -21,12 +21,12 @@
 |------|------|--------|------|
 | `AllowDogtagLooting` | bool | true | 사망 시 독택 루팅 허용 |
 | `DisableSuicideDogtagLooting` | bool | false | 자살 시 독택 루팅 비활성화 |
-| `EnableDogtagRespawnDelay` | bool | false | 리스폰 후 독택 생성 지연 사용 |
-| `DogtagRespawnDelaySeconds` | int | 300 | 리스폰 후 독택 생성까지의 지연 시간(초) |
+| `EnableDogtagRespawnDelay` | bool | false | 리스폰 후 독택 루팅 지연 사용 |
+| `DogtagRespawnDelaySeconds` | int | 300 | 스폰 후 독택 루팅 가능까지의 지연 시간(초) |
 | `ShowPlayerKills` | bool | true | 플레이어 킬 수 표시 |
 | `ShowAIKills` | bool | true | AI 킬 수 표시 |
 | `DistanceUnit` | int | 0 | 거리 단위 (0=미터, 1=야드) |
-| `ShowDistance` | bool | true | 사망 독택 정보에 거리 정보 표시 |
+| `ShowDistance` | bool | true | 거리 표시 |
 | `KeepKillCountsOnDeath` | bool | true | 사망 시 킬 카운트 유지 |
 
 ---
