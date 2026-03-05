@@ -33,3 +33,94 @@
   }
 }
 ```
+
+---
+
+## 날짜/시간 제한 설정 (세부 동작)
+
+거래 가능 여부는 **서버 기준**으로 판단됩니다. `IsTradeEnabled()`가 `false`이면 거래가 완전히 차단됩니다.
+
+### UseDateRange
+
+- **false:** 날짜 제한 없음. `StartDate`, `EndDate`는 무시됩니다.
+- **true:** `StartDate`~`EndDate` 범위 내에서만 거래 가능.
+
+### StartDate / EndDate
+
+- **형식:** `YYYY/MM/DD` (예: `2025/03/01`)
+- **UseDateRange가 true일 때:**
+  - `StartDate`만 있으면: 현재 날짜 ≥ StartDate일 때만 거래 가능
+  - `EndDate`만 있으면: 현재 날짜 ≤ EndDate일 때만 거래 가능
+  - 둘 다 있으면: StartDate ≤ 현재 날짜 ≤ EndDate일 때만 거래 가능
+  - 둘 다 비어 있으면: 날짜 제한 없음 (UseDateRange가 true여도)
+
+### TimeZone
+
+- `StartDate`, `EndDate`, `UseWeekendOnly`의 **날짜/요일 계산**에 사용되는 시간대입니다.
+- 서버 UTC 시간을 이 시간대로 변환한 뒤 비교합니다.
+
+**지원 값 (대소문자 구분):**
+
+| 값 | 설명 |
+|----|------|
+| `UTC`, `GMT`, `UK`, `London` | UTC+0 |
+| `KST`, `Korea`, `JST`, `Japan` | UTC+9 |
+| `CST`, `China`, `HKT`, `HongKong`, `SGT`, `Singapore`, `MYT`, `Malaysia`, `PHT`, `Philippines`, `TPE`, `Taiwan` | UTC+8 |
+| `ICT`, `Thailand`, `VNT`, `Vietnam`, `WIB`, `Indonesia` | UTC+7 |
+| `IST`, `India` | UTC+5:30 |
+| `MSK`, `Moscow`, `Russia` | UTC+3 |
+| `CET`, `Europe`, `Germany`, `France`, `Paris`, `Italy`, `Rome`, `Spain`, `Madrid` | UTC+1 |
+| `EST`, `US_East`, `NewYork`, `Toronto`, `Canada_East` | UTC-5 |
+| `CST_MX`, `Mexico` | UTC-6 |
+| `PST`, `US_West`, `LosAngeles`, `Vancouver`, `Canada_West` | UTC-8 |
+| `BRT`, `Brazil` | UTC-3 |
+| `AEST`, `Australia`, `Sydney` | UTC+10 |
+| `NZST`, `NewZealand`, `Auckland` | UTC+12 |
+
+### UseWeekendOnly
+
+- **true:** **토요일·일요일**에만 거래 가능 (해당 TimeZone 기준).
+- **주의:** `UseWeekendOnly`를 사용하려면 **반드시** 다음이 모두 충족되어야 합니다.
+  - `UseDateRange` = true
+  - `StartDate` ≠ ""
+  - `EndDate` ≠ ""
+- 위 조건이 하나라도 맞지 않으면 거래가 항상 차단됩니다.
+
+### 동작 순서 요약
+
+1. `UseDateRange` = false → 날짜/주말 제한 없음
+2. `UseDateRange` = true → `StartDate`/`EndDate` 범위 확인
+3. `UseWeekendOnly` = true → 위 범위 내에서 **토·일요일만** 거래 가능
+
+### 날짜 설정 예시
+
+| 목적 | UseDateRange | StartDate | EndDate | UseWeekendOnly | TimeZone |
+|------|--------------|-----------|---------|----------------|----------|
+| 제한 없음 | false | "" | "" | false | - |
+| 3월 한 달만 | true | "2025/03/01" | "2025/03/31" | false | "KST" |
+| 3월 주말만 | true | "2025/03/01" | "2025/03/31" | true | "KST" |
+| 특정일부터 무제한 | true | "2025/03/15" | "" | false | "UTC" |
+
+---
+
+## 설정 예시
+
+```json
+{
+  "Version": 8,
+  "Enabled": true,
+  "UseDateRange": false,
+  "UseWeekendOnly": false,
+  "StartDate": "",
+  "EndDate": "",
+  "TimeZone": "UTC",
+  "IncludeAttachmentsPrice": false,
+  "TradeConditions": {
+    "Enabled": 1,
+    "PlayerDogtag": { ... },
+    "AIDogtag": { ... }
+  }
+}
+```
+
+[거래 조건 (TradeConditions) →](TradeConditions)
