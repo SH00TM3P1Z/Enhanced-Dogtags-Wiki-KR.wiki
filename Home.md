@@ -1,0 +1,31 @@
+# Enhanced Dogtags - 독택 설정 위키
+
+DayZ Enhanced Dogtags 모드의 모든 독택 관련 설정을 설명하는 문서입니다.
+
+## 목차
+
+1. [설정 파일 경로](#설정-파일-경로)
+2. [독택 거래 설정 (DogtagTradeSettings)](#독택-거래-설정)
+3. [거래 조건 (TradeConditions)](#거래-조건)
+4. [아이템별 거래 조건 (ItemTradeConditions)](#아이템별-거래-조건)
+5. [거래 아이템 목록](#거래-아이템-목록)
+
+---
+
+## 설정 파일 경로
+
+모든 설정 파일은 서버 프로필 폴더 기준으로 저장됩니다.
+
+| 경로 | 설명 |
+|------|------|
+| `$profile:EnhancedDogtag\Config\` | 설정 폴더 |
+| `$profile:EnhancedDogtag\Config\DogtagTradeSettings.json` | 독택 거래 메인 설정 |
+| `$profile:EnhancedDogtag\Config\Category\` | 카테고리별 거래 아이템 JSON |
+
+> **참고:** `$profile:`은 DayZ 서버 프로필 경로입니다. (예: `C:\Users\...\Documents\DayZ\Profiles\`)
+
+---
+
+## 독택 거래 설정
+
+[거래 설정 상세 문서 →](DogtagTradeSettings)
