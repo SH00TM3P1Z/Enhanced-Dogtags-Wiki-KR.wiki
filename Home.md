@@ -45,3 +45,21 @@ SH00TM3P1Z(SMPZ)가 제작한 Enhanced Dogtags 모드의 모든 독택 관련 �
 ## 독택 거래 설정
 
 [거래 설정 상세 문서 →](DogtagTradeSettings)
+
+---
+
+## 거래 조건 (TradeConditions)
+
+[거래 조건 상세 문서 →](TradeConditions)
+
+---
+
+## 아이템별 거래 조건 (ItemTradeConditions)
+
+[아이템별 거래 조건 상세 문서 →](ItemTradeConditions)
+
+---
+
+## 거래 아이템 목록
+
+[거래 아이템 목록 상세 문서 →](TradeItemList)
