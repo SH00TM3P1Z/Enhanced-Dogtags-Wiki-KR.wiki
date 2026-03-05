@@ -2,13 +2,13 @@
 
 **파일 경로:** `$profile:EnhancedDogtag\Data\DogtagLifetime.json`
 
-플레이어별 독택 생존 시간, 킬 수, Death Wish 레벨 등을 **서버가 자동으로 저장**하는 데이터 파일입니다. 설정 파일이 아니라 **런타임 데이터**이므로 수동 편집을 권장하지 않습니다.
+플레이어별 독택 생존 시간, 킬 수, 데스 위시 레벨 등을 **서버가 자동으로 저장**하는 데이터 파일입니다. 설정 파일이 아니라 **런타임 데이터**이므로 수동 편집을 권장하지 않습니다.
 
 ---
 
 ## 용도
 
-- **Death Wish 유지:** `KeepDeathWishOnDeath`가 켜져 있을 때, 사망 시 Death Wish 레벨을 다음 리스폰에 복원
+- **데스 위시 유지:** `KeepDeathWishOnDeath`가 켜져 있을 때, 사망 시 데스 위시 레벨을 다음 리스폰에 복원
 - **킬 카운트 유지:** `KeepKillCountsOnDeath`가 켜져 있을 때, 사망 시 플레이어/AI 킬 수를 새 독택에 반영
 - 플레이어 사망 시 생성되는 독택에 이전 데이터를 적용
 
@@ -42,7 +42,7 @@
 | `PlayerName` | string | 플레이어 이름 |
 | `PlayerId` | string | 스팀 ID (고유 식별자) |
 | `LifetimeSeconds` | int | 마지막 생존 시간(초) |
-| `TagType` | string | 독택 타입 (예: `SMPZ_Dogtag_DeathWish_1` ~ `5`, 일반 독택 등) |
+| `TagType` | string | 독택 타입 (예: `SMPZ_Dogtag_DeathWish_1` ~ `5`, 기본 독택 등) |
 | `BloodType` | string | 혈액형 (O+, O-, A+, A-, B+, B-, AB+, AB-, None) |
 | `PlayerKillCount` | int | 플레이어 킬 수 |
 | `AIKillCount` | int | AI 킬 수 |
