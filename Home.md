@@ -13,6 +13,7 @@ SH00TM3P1Z(SMPZ)가 제작한 Enhanced Dogtags 모드의 모든 독택 관련 �
 5. [거래 조건 (TradeConditions)](#거래-조건)
 6. [아이템별 거래 조건 (ItemTradeConditions)](#아이템별-거래-조건)
 7. [거래 아이템 목록](#거래-아이템-목록)
+8. [독택 라이프타임 데이터 (DogtagLifetime)](#독택-라이프타임-데이터)
 
 ---
 
@@ -27,6 +28,7 @@ SH00TM3P1Z(SMPZ)가 제작한 Enhanced Dogtags 모드의 모든 독택 관련 �
 | `$profile:EnhancedDogtag\Config\AIDogtagSettings.json` | AI 독택 설정 |
 | `$profile:EnhancedDogtag\Config\DogtagTradeSettings.json` | 독택 거래 메인 설정 |
 | `$profile:EnhancedDogtag\Config\Category\` | 카테고리별 거래 아이템 JSON |
+| `$profile:EnhancedDogtag\Data\DogtagLifetime.json` | 독택 라이프타임 데이터 (자동 생성, 수동 편집 비권장) |
 
 > **참고:** `$profile:`은 DayZ 서버 프로필 경로입니다. (예: `DayZServer\Profiles\`)
 
@@ -65,3 +67,9 @@ SH00TM3P1Z(SMPZ)가 제작한 Enhanced Dogtags 모드의 모든 독택 관련 �
 ## 거래 아이템 목록
 
 [거래 아이템 목록 상세 문서 →](TradeItemList)
+
+---
+
+## 독택 라이프타임 데이터 (DogtagLifetime)
+
+[독택 라이프타임 데이터 상세 문서 →](DogtagLifetimeData)
