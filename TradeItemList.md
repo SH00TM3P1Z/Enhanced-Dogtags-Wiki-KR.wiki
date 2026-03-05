@@ -50,6 +50,18 @@ Config/
 | `Attachments` | array | | 부착물 목록 (선택) |
 | `ItemTradeConditions` | object | | 아이템별 거래 조건 (선택) |
 
+### 항목 세부 동작
+
+**ItemClassName:** DayZ 게임 내 아이템 클래스명입니다. 잘못된 이름을 쓰면 아이템이 생성되지 않습니다.
+
+**CustomName:** 비우면 게임 기본 이름을 사용합니다. 값을 넣으면 거래 UI에 이 이름으로 표시됩니다.
+
+**NeedDogtagAmount:** 이 아이템 하나를 거래하는 데 필요한 독택 개수입니다. DogtagTradeSettings의 IncludeAttachmentsPrice가 true면 부착물 가격이 여기에 더해집니다.
+
+**Attachments:** 이 아이템에 달릴 부착물 목록입니다. 부착물도 거래 아이템 목록에 등록된 경우 IncludeAttachmentsPrice가 true일 때 가격이 합산됩니다.
+
+**ItemTradeConditions:** 없거나 Enabled가 0이면 전역 TradeConditions를 사용합니다. Enabled가 1이면 이 아이템만 다른 거래 조건을 사용합니다.
+
 ---
 
 ## Attachments 예시
