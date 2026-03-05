@@ -2,6 +2,8 @@
 
 SH00TM3P1Z(SMPZ)가 제작한 Enhanced Dogtags 모드의 모든 독택 관련 설정을 설명하는 문서입니다.
 
+> **실시간 동기화:** 모든 독택 설정(DogtagSettings, AIDogtagSettings, DogtagTradeSettings, 카테고리별 JSON 등)은 **파일 저장 시 실시간으로 서버에 반영**됩니다. 서버 재시작 없이 설정 변경이 적용됩니다.
+
 ## 목차
 
 1. [설정 파일 경로](#설정-파일-경로)
